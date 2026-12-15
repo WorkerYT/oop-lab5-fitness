@@ -1,0 +1,14 @@
+# Build directories
+/build/
+/cmake-build-*/
+
+# Compiled files
+/fitness_club
+/fitness_club.exe
+*.o
+*.obj
+
+# Local IDE settings and macOS files
+/.idea/
+/.vscode/
+.DS_Store
